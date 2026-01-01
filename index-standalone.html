@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="وكالة جراند - شريكك الإبداعي في الدعاية والإعلان والتسويق الرقمي">
+    <title>وكالة جراند | Grand Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Kufi Arabic', sans-serif;
+            background-color: #ffffff;
+            color: #13447C;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                padding: 0 1.5rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .container {
+                padding: 0 2rem;
+            }
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(4px);
+            border-bottom: 1px solid #E5EDF5;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            color: #13447C;
+            transition: opacity 0.3s;
+        }
+
+        .logo:hover {
+            opacity: 0.85;
+        }
+
+        .logo img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+
+        nav {
+            display: none;
+            align-items: center;
+            gap: 2rem;
+            flex: 1;
+            justify-content: center;
+        }
+
+        @media (min-width: 768px) {
+            nav {
+                display: flex;
+            }
+        }
+
+        nav a {
+            color: #13447C;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.875rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #41C0F0;
+        }
+
+        .social-icons {
+            display: none;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .social-icons {
+                display: flex;
+            }
+        }
+
+        .social-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid #E5EDF5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #13447C;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-icon:hover {
+            background-color: #41C0F0;
+            color: white;
+            border-color: #41C0F0;
+        }
+
+        .social-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #ffffff 0%, #f0f8ff 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 2rem 0;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 80px;
+            right: 40px;
+            width: 288px;
+            height: 288px;
+            background: rgba(65, 192, 240, 0.1);
+            border-radius: 50%;
+            filter: blur(64px);
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 80px;
+            left: 40px;
+            width: 384px;
+            height: 384px;
+            background: rgba(19, 68, 124, 0.05);
+            border-radius: 50%;
+            filter: blur(64px);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            max-width: 48rem;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #13447C;
+            line-height: 1.2;
+        }
+
+        @media (min-width: 768px) {
+            .hero h1 {
+                font-size: 3.75rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .hero h1 {
+                font-size: 4.5rem;
+            }
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            color: #939598;
+            font-weight: 500;
+        }
+
+        .cta-button {
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #13447C 0%, #41C0F0 100%);
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .cta-button:hover {
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+            transform: scale(1.05);
+        }
+
+        /* Agency Section */
+        .agency-section {
+            padding: 5rem 0;
+            background-color: #ffffff;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #13447C;
+            margin-bottom: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .section-title {
+                font-size: 3rem;
+            }
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: #939598;
+            margin-bottom: 2rem;
+        }
+
+        .agency-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            .agency-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .agency-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .agency-content p {
+            color: #939598;
+            line-height: 1.8;
+        }
+
+        .profile-button {
+            align-self: flex-start;
+            padding: 0.75rem 1.5rem;
+            background-color: #41C0F0;
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s;
+        }
+
+        .profile-button:hover {
+            box-shadow: 0 4px 12px rgba(65, 192, 240, 0.3);
+        }
+
+        .agency-image {
+            height: 384px;
+            background: linear-gradient(135deg, rgba(19, 68, 124, 0.1) 0%, rgba(65, 192, 240, 0.1) 100%);
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Services Section */
+        .services-section {
+            padding: 5rem 0;
+            background: linear-gradient(180deg, #ffffff 0%, #f0f8ff 100%);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .service-card {
+            padding: 2rem;
+            background-color: #F5FBFF;
+            border-radius: 1rem;
+            border: 1px solid #E5EDF5;
+            transition: all 0.3s;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .service-card:hover {
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-color: #41C0F0;
+        }
+
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            background: rgba(65, 192, 240, 0.1);
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: all 0.3s;
+        }
+
+        .service-card:hover .service-icon {
+            background-color: #41C0F0;
+            color: white;
+        }
+
+        .service-icon svg {
+            width: 32px;
+            height: 32px;
+            color: #41C0F0;
+        }
+
+        .service-card:hover .service-icon svg {
+            color: white;
+        }
+
+        .service-content h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #13447C;
+            margin-bottom: 0.5rem;
+        }
+
+        .service-content p {
+            color: #939598;
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        /* Why Us Section */
+        .why-us-section {
+            padding: 5rem 0;
+            background-color: #ffffff;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .values-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .value-card {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .value-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, #13447C 0%, #41C0F0 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .value-icon svg {
+            width: 32px;
+            height: 32px;
+            color: white;
+        }
+
+        .value-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #13447C;
+        }
+
+        .value-card p {
+            color: #939598;
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 5rem 0;
+            background: linear-gradient(180deg, #ffffff 0%, #f0f8ff 100%);
+        }
+
+        .contact-container {
+            max-width: 32rem;
+            margin: 0 auto;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            padding: 2rem;
+            background-color: white;
+            border-radius: 1rem;
+            border: 1px solid #E5EDF5;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 0.75rem 1rem;
+            background-color: #F5FBFF;
+            border: 1px solid #E5EDF5;
+            border-radius: 0.5rem;
+            font-family: 'Noto Kufi Arabic', sans-serif;
+            font-size: 1rem;
+            color: #13447C;
+            transition: border-color 0.3s;
+            text-align: right;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #939598;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #41C0F0;
+        }
+
+        .form-group textarea {
+            resize: none;
+            min-height: 120px;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, #13447C 0%, #41C0F0 100%);
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .submit-button:hover {
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+            transform: scale(1.02);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #1A3A5C 0%, #0D2B5F 100%);
+            color: white;
+            padding: 3rem 0 1rem;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: repeating-linear-gradient(
+                90deg,
+                transparent,
+                transparent 2px,
+                rgba(255, 255, 255, 0.02) 2px,
+                rgba(255, 255, 255, 0.02) 4px
+            );
+            pointer-events: none;
+        }
+
+        .footer-content {
+            position: relative;
+            z-index: 10;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (min-width: 768px) {
+            .footer-content {
+                grid-template-columns: 1fr 1fr 1fr;
+                align-items: flex-start;
+            }
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-logo img {
+            width: 56px;
+            height: 56px;
+            object-fit: contain;
+        }
+
+        .footer-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .footer-nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .footer-nav a:hover {
+            color: #41C0F0;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .footer-social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+            backdrop-filter: blur(4px);
+        }
+
+        .footer-social-icon:hover {
+            background-color: #41C0F0;
+            color: #13447C;
+            border-color: #41C0F0;
+        }
+
+        .footer-social-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .footer-bottom {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            padding-top: 2rem;
+        }
+
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mb-4 {
+            margin-bottom: 1rem;
+        }
+
+        .mb-6 {
+            margin-bottom: 1.5rem;
+        }
+
+        .mb-12 {
+            margin-bottom: 3rem;
+        }
+
+        .mt-4 {
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <svg width="48" height="48" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="35" r="20" fill="#13447C" stroke="#41C0F0" stroke-width="3"/>
+                        <path d="M35 50 Q50 65 65 50" stroke="#41C0F0" stroke-width="6" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </a>
+
+                <nav>
+                    <a href="#home">الرئيسية</a>
+                    <a href="#services">خدماتنا</a>
+                    <a href="#portfolio">أعمالنا</a>
+                    <a href="#contact">طلب مشروع جديد</a>
+                </nav>
+
+                <div class="social-icons">
+                    <a href="https://wa.me/966538798007" class="social-icon" target="_blank" title="WhatsApp">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.781 1.226l-.308.156-.319-.052c-1.003-.164-1.938-.271-2.857-.271C2.744 6.27 0 8.965 0 12.37c0 2.096.584 4.09 1.604 5.782L.064 23.537l6.577-1.423A9.882 9.882 0 0012.05 24c5.363 0 9.905-4.453 9.905-9.932 0-2.65-.674-5.159-1.96-7.38-1.335-2.344-3.291-4.113-5.594-5.205a9.936 9.936 0 00-3.4-.622Z"/>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com/graand_ksa" class="social-icon" target="_blank" title="Instagram">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163C8.756 0 8.331.012 7.052.07 2.696.278.278 2.579.07 7.052.012 8.331 0 8.756 0 12s.012 3.669.07 4.948c.208 4.474 2.626 6.875 7.052 7.083 1.279.058 1.704.07 4.948.07s3.669-.012 4.948-.07c4.469-.208 6.875-2.626 7.083-7.052.058-1.279.07-1.704.07-4.948s-.012-3.669-.07-4.948c-.208-4.474-2.626-6.875-7.052-7.083C15.669.012 15.244 0 12 0z"/>
+                            <circle cx="12" cy="12" r="3.6"/>
+                        </svg>
+                    </a>
+                    <a href="https://tiktok.com" class="social-icon" target="_blank" title="TikTok">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19.498 3.71a4.502 4.502 0 1 0 4.502 4.502A4.503 4.503 0 0 0 19.498 3.71Zm0 7.005a2.503 2.503 0 1 1 0-5.006 2.503 2.503 0 0 1 0 5.006Z"/>
+                            <path d="M9.75 3.5a.75.75 0 0 0-.75.75v15a.75.75 0 0 0 .75.75h3.5a.75.75 0 0 0 .75-.75v-15a.75.75 0 0 0-.75-.75h-3.5Z"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" class="social-icon" target="_blank" title="LinkedIn">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.731-2.004 1.438-.103.25-.129.599-.129.948v5.419h-3.554s.05-8.736 0-9.646h3.554v1.364c.429-.662 1.196-1.608 2.902-1.608 2.12 0 3.71 1.39 3.71 4.374v5.516zM5.337 8.855c-1.144 0-1.915-.758-1.915-1.71 0-.955.77-1.71 1.958-1.71 1.187 0 1.927.755 1.94 1.71 0 .952-.753 1.71-1.983 1.71zm1.946 11.597H3.392V9.006h3.891v11.446zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>مرحباً بك في جراند</h1>
+                <p>منصة متخصصة في تصميم الهويات البصرية والشعارات الاحترافية</p>
+                <a href="#contact" class="cta-button">ابدأ مشروعك الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agency Section -->
+    <section class="agency-section">
+        <div class="container">
+            <div class="agency-grid">
+                <div class="agency-content">
+                    <h2 class="section-title">وكالة جراند</h2>
+                    <p>في جراند، نحن شريكك الإبداعي المتخصص في خدمات الدعاية والإعلان والتسويق الرقمي عبر الإنترنت. فريقنا المكون من خبراء محترفين، يعمل عن بُعد من مختلف المناطق، لتنفيذ حلول إعلانية متكاملة تلبي احتياجات مختلف القطاعات، مع تركيز خاص على السوق السعودي لضمان تحقيق أفضل النتائج.</p>
+                    <button class="profile-button">عرض بروفايل الوكالة →</button>
+                </div>
+                <div class="agency-image"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="text-center mb-12">
+                <h2 class="section-title">مجالات نبدع بها</h2>
+                <p class="section-subtitle">نضيف لك عصارة خبرتنا لنخلق لك حلولاً إبداعية متميزة</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2zm0 2a8 8 0 100 16 8 8 0 000-16z"/>
+                        </svg>
+                    </div>
+                    <div class="service-content">
+                        <h3>إدارة حسابات التواصل الاجتماعي</h3>
+                        <p>نساعدك في فتح وإدارة حساباتك على وسائل التواصل الاجتماعي، لتعزيز حضورك الرقمي والتفاعل مع العملاء.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2zm0 2a8 8 0 100 16 8 8 0 000-16z"/>
+                        </svg>
+                    </div>
+                    <div class="service-content">
+                        <h3>تصميم هوية كاملة</h3>
+                        <p>نحن هنا لتلبية احتياجاتك وضمان تحقيق أفضل النتائج. فريقنا المتكامل مستعد لخدمتك وتقديم حلول إبداعية.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2zm0 2a8 8 0 100 16 8 8 0 000-16z"/>
+                        </svg>
+                    </div>
+                    <div class="service-content">
+                        <h3>التصميم الجرافيكي</h3>
+                        <p>من خلاله نسرد قصص نجاح، لجذب العملاء وتحفيزهم للانضمام إلينا وتحقيق أهدافهم التسويقية.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2zm0 2a8 8 0 100 16 8 8 0 000-16z"/>
+                        </svg>
+                    </div>
+                    <div class="service-content">
+                        <h3>تصميم الشعارات</h3>
+                        <p>نبتكر شعارات فريدة تعبر عن قيم ومميزات العلامة التجارية، لتكون رمزًا مميزًا ومعبرًا.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us-section">
+        <div class="container">
+            <div class="text-center mb-12">
+                <h2 class="section-title">لماذا نحن</h2>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>الإبداع</h3>
+                    <p>نقدم حلولاً إعلانية تخرج عن المألوف وتلهم الجمهور</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>الجودة</h3>
+                    <p>نحرص على تقديم خدمات ذات معايير عالية في كل مشروع</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>الشفافية</h3>
+                    <p>نتعامل مع عملائنا بوضوح وأمانة في كل مرحلة</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>الالتزام</h3>
+                    <p>نلتزم بتقديم أفضل ما لدينا لتحقيق رضى العملاء</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>العمل الجماعي</h3>
+                    <p>نؤمن بقوة التعاون وتكامل الجهود لتحقيق النجاح</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>الابتكار المستدام</h3>
+                    <p>تطوير حلول إبداعية تتماشى مع أحدث الاتجاهات</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="text-center mb-12">
+                    <h2 class="section-title">طلب مشروع جديد</h2>
+                    <p class="section-subtitle">تواصل معنا الآن وابدأ مشروعك الإبداعي</p>
+                </div>
+
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="اسمك الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="بريدك الإلكتروني" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="tel" placeholder="رقم الهاتف" required>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea placeholder="تفاصيل مشروعك" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">أرسل عبر WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <svg width="56" height="56" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="35" r="20" fill="#41C0F0" stroke="white" stroke-width="3"/>
+                        <path d="M35 50 Q50 65 65 50" stroke="white" stroke-width="6" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </div>
+
+                <nav class="footer-nav">
+                    <a href="#home">الرئيسية</a>
+                    <a href="#services">خدماتنا</a>
+                    <a href="#portfolio">أعمالنا</a>
+                    <a href="#contact">طلب مشروع جديد</a>
+                </nav>
+
+                <div class="footer-social">
+                    <a href="https://wa.me/966538798007" class="footer-social-icon" target="_blank" title="WhatsApp">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.781 1.226l-.308.156-.319-.052c-1.003-.164-1.938-.271-2.857-.271C2.744 6.27 0 8.965 0 12.37c0 2.096.584 4.09 1.604 5.782L.064 23.537l6.577-1.423A9.882 9.882 0 0012.05 24c5.363 0 9.905-4.453 9.905-9.932 0-2.65-.674-5.159-1.96-7.38-1.335-2.344-3.291-4.113-5.594-5.205a9.936 9.936 0 00-3.4-.622Z"/>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com/graand_ksa" class="footer-social-icon" target="_blank" title="Instagram">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163C8.756 0 8.331.012 7.052.07 2.696.278.278 2.579.07 7.052.012 8.331 0 8.756 0 12s.012 3.669.07 4.948c.208 4.474 2.626 6.875 7.052 7.083 1.279.058 1.704.07 4.948.07s3.669-.012 4.948-.07c4.469-.208 6.875-2.626 7.083-7.052.058-1.279.07-1.704.07-4.948s-.012-3.669-.07-4.948c-.208-4.474-2.626-6.875-7.052-7.083C15.669.012 15.244 0 12 0z"/>
+                            <circle cx="12" cy="12" r="3.6"/>
+                        </svg>
+                    </a>
+                    <a href="https://tiktok.com" class="footer-social-icon" target="_blank" title="TikTok">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19.498 3.71a4.502 4.502 0 1 0 4.502 4.502A4.503 4.503 0 0 0 19.498 3.71Zm0 7.005a2.503 2.503 0 1 1 0-5.006 2.503 2.503 0 0 1 0 5.006Z"/>
+                            <path d="M9.75 3.5a.75.75 0 0 0-.75.75v15a.75.75 0 0 0 .75.75h3.5a.75.75 0 0 0 .75-.75v-15a.75.75 0 0 0-.75-.75h-3.5Z"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" class="footer-social-icon" target="_blank" title="LinkedIn">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.731-2.004 1.438-.103.25-.129.599-.129.948v5.419h-3.554s.05-8.736 0-9.646h3.554v1.364c.429-.662 1.196-1.608 2.902-1.608 2.12 0 3.71 1.39 3.71 4.374v5.516zM5.337 8.855c-1.144 0-1.915-.758-1.915-1.71 0-.955.77-1.71 1.958-1.71 1.187 0 1.927.755 1.94 1.71 0 .952-.753 1.71-1.983 1.71zm1.946 11.597H3.392V9.006h3.891v11.446zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة لوكالة جراند © 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            const form = event.target;
+            const name = form.querySelector('input[type="text"]').value;
+            const email = form.querySelector('input[type="email"]').value;
+            const phone = form.querySelector('input[type="tel"]').value;
+            const message = form.querySelector('textarea').value;
+            
+            const whatsappMessage = `مرحباً، أنا ${name}\nالبريد الإلكتروني: ${email}\nالهاتف: ${phone}\nالرسالة: ${message}`;
+            const whatsappUrl = `https://wa.me/966538798007?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            window.open(whatsappUrl, '_blank');
+            form.reset();
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
